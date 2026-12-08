@@ -159,6 +159,10 @@ a:focus-visible {
 
 .full p { line-height: 1.55; }
 
+.panel.full h2 + p { margin-bottom: 0.75rem; }
+
+.panel.full ul + p { margin-top: 1rem; }
+
 .panel li ul {
   margin: 0.75rem 0 0;
   padding-left: 1.25rem;
